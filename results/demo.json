@@ -1,0 +1,16 @@
+{
+  "seed": 10005,
+  "selection": "lowest rescued holdout seed",
+  "outcomes": {
+    "base": {
+      "outcome": "collision",
+      "hit": "north rack",
+      "steps": 94
+    },
+    "adapted": {
+      "outcome": "success",
+      "hit": null,
+      "steps": 190
+    }
+  }
+}

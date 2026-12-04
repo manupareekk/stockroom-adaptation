@@ -1,0 +1,19 @@
+{
+  "units": "metres, seconds, radians",
+  "site": "S-01 receiving stockroom (designed reference room, not surveyed)",
+  "room_size": [9.0, 4.4],
+  "route_y": 2.2,
+  "goal_x": 8.25,
+  "goal_y_tolerance": 0.40,
+  "floor_patch_x": [2.9, 6.65],
+  "robot": {"radius": 0.18, "speed": 0.8, "yaw_limit": 2.2, "yaw_time_constant": 0.17, "dt": 0.05, "horizon_s": 13.0},
+  "site_layout": [
+    {"name": "south rack", "box": [4.25, 0.5, 6.45, 1.76]},
+    {"name": "north rack", "box": [4.25, 2.64, 6.45, 3.90]},
+    {"name": "packing bench", "box": [6.85, 0.40, 8.35, 1.35]},
+    {"name": "return bins", "box": [0.95, 3.33, 2.55, 4.10]}
+  ],
+  "site_contact": {"yaw_bias_range": [0.26, 1.11], "description": "Effective left-turn drift on worn receiving mat; design assumption, not a measured coefficient of friction."},
+  "generic_contact": {"yaw_bias_range": [-0.12, 0.12]},
+  "lighting": {"ambient_relative": 0.72, "description": "Uniform ambient tint, used for rendering only; the controller has no camera."}
+}

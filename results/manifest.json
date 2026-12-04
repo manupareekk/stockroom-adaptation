@@ -1,0 +1,13 @@
+{
+  "seed_start_inclusive": 10000,
+  "seed_stop_exclusive": 10400,
+  "bootstrap_seed": 733,
+  "bootstrap_replicates": 10000,
+  "sha256": {
+    "assets/scenes.json": "947d38fe601b2e324799ef6edeac9b1f91092b04d10d65e8a3804633b54fce62",
+    "sim.py": "451eaada24465b389ce4a5424618c737cadcb740931f3b7f6845fe7b1ffba6da",
+    "train.py": "305dd0708a1ce7349dbd4dc66af4c23360d2d5ab0b554566d0b6069d7fcf72bf",
+    "evaluate.py": "765e86491334082d0656a084f9f3171b78b32e1cc57b3587fc4fab7902ee007e",
+    "results/checkpoints.json": "747e5e728107c0a5b5397237886cc155b5058e26199db22556d8c0af1f8bfae3"
+  }
+}
